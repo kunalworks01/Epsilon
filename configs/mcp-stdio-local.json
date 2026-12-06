@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "kali": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "epsilon.mcp_bridge",
+        "--local"
+      ],
+      "description": "Epsilon Native Kali MCP (direct local stdio, no Docker required)",
+      "timeout": 300
+    }
+  }
+}

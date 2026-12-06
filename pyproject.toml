@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epsilon-toolkit"
+version = "1.0.0"
+description = "Unified authorized Kali penetration testing MCP toolkit, HTTP auditor, multi-LLM agent CLI, and structured security knowledge base."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=3.0.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0.0"]
+agents = [
+    "litellm>=1.50.0",
+    "openai>=1.50.0",
+    "google-genai>=1.0.0",
+    "ollama>=0.4.0",
+]
+all = [
+    "mcp>=1.0.0",
+    "litellm>=1.50.0",
+    "openai>=1.50.0",
+    "google-genai>=1.0.0",
+    "ollama>=0.4.0",
+]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+epsilon = "epsilon.cli:main"
+epsilon-server = "epsilon.server:main"
+epsilon-mcp = "epsilon.mcp_bridge:main"
+
+[tool.setuptools.packages.find]
+include = ["epsilon*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local user configs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+api.config.json
+
+# Engagement session artifacts (never commit target/client data)
+sessions/*
+!sessions/.gitkeep
+workspace/
+/tmp/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/

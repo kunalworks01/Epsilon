@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "epsilon-kali": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/Epsilon/epsilon/mcp_bridge.py",
+        "--server",
+        "http://127.0.0.1:5000"
+      ],
+      "description": "Epsilon Kali MCP Bridge (connects via SSH tunnel or local Flask API server)",
+      "timeout": 300
+    }
+  }
+}

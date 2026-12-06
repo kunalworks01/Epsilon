@@ -1,0 +1,15 @@
+# Core runtime (API server, HTTP security auditor, Rich CLI, stdlib MCP fallback)
+Flask>=3.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+rich>=13.7.0
+
+# FastMCP official Python SDK (recommended for MCP stdio/Streamable-HTTP bridge)
+mcp>=1.0.0
+
+# Optional standalone multi-LLM CLI backends (`epsilon chat`)
+# Uncomment or install as needed:
+# litellm>=1.50.0
+# openai>=1.50.0
+# google-genai>=1.0.0
+# ollama>=0.4.0
